@@ -1,6 +1,6 @@
 import axios from "axios";
-
-const API = "http://localhost:5000/api/requests";
+import { API_BASE } from "./api";
+const API = `${API_BASE}/api/auth`;
 
 export const sendRequest = (requestData) => {
   return axios.post(`${API}/send`, requestData);

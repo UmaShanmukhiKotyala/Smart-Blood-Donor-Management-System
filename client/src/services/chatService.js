@@ -1,6 +1,6 @@
 import axios from "axios";
-
-const API = "http://localhost:5000/api/chat";
+import { API_BASE } from "./api";
+const API = `${API_BASE}/api/auth`;
 
 // Get chats of a user
 export const getChats = (userId) => {

@@ -1,6 +1,6 @@
 import axios from "axios";
-
-const API = "http://localhost:5000/api/messages";
+import { API_BASE } from "./api";
+const API = `${API_BASE}/api/auth`;
 
 // Send Message
 export const sendMessage = (messageData) => {

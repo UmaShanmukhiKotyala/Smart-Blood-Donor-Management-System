@@ -1,7 +1,7 @@
 import axios from "axios";
-
+import { API_BASE } from "./api";
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/auth",
+  baseURL: `${API_BASE}/api/auth`,
 });
 
 export const registerUser = (userData) => {
