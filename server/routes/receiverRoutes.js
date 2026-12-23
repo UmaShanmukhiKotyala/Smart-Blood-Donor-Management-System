@@ -2,12 +2,8 @@ const express = require("express");
 const router = express.Router();
 
 const {
-  createReceiverRequest,
-} = require("../controllers/receiverController");
-const {
-  registerReceiver,
-  getReceiverByUserId,
-} = require("../controllers/receiverController");
+    createReceiverRequest
+} = require("../controllers/ReceiverController");
 
 router.post("/register", createReceiverRequest);
 
